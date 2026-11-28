@@ -1,0 +1,60 @@
+{
+  "retrieval": {
+    "n": 300,
+    "MRR@5 (τ=0.6)": 0.965,
+    "MaxSim@1": 0.7712461201349894,
+    "MaxSim@3": 0.8176266253987948,
+    "MaxSim@5": 0.8282305757204692,
+    "Hit@1 (τ=0.6)": 0.94,
+    "Hit@3 (τ=0.6)": 0.99,
+    "Hit@5 (τ=0.6)": 0.99,
+    "OOD rejection": 0.5
+  },
+  "answers": {
+    "số câu": 40,
+    "tỷ lệ từ chối": 0.0,
+    "tỷ lệ dùng đoạn trích dự phòng": 0.0,
+    "Accuracy (tất cả, điểm ≥ 4)": 0.15,
+    "Accuracy (chỉ câu đã trả lời)": 0.15,
+    "Chấp nhận được (điểm ≥ 3, tất cả)": 0.75,
+    "điểm LLM chấm trung bình (1-5)": 2.85,
+    "Faithfulness (supported = 1, partially = 0.5)": 0.85,
+    "Faithfulness: tỷ lệ 'unsupported'": 0.1,
+    "độ giống nghĩa với đáp án (cosine)": 0.7732229232788086,
+    "ROUGE-L F1": 0.1622451811172266,
+    "token F1": 0.24332461301035607,
+    "tỷ lệ câu bị lặp": 0.025,
+    "độ trễ trung vị (giây)": 1.382307767868042,
+    "độ trễ p95 (giây)": 3.060293436050414,
+    "lần chấm điểm lỗi": 0
+  },
+  "router": {
+    "accuracy": 1.0,
+    "acc[booking]": 1.0,
+    "acc[cancel]": 1.0,
+    "acc[chitchat]": 1.0,
+    "acc[medical_qa]": 1.0
+  },
+  "entities": {
+    "acc[ngày]": 1.0,
+    "acc[giờ]": 1.0,
+    "acc[SĐT]": 1.0,
+    "acc[họ tên]": 1.0,
+    "acc[chuyên khoa]": 0.9411764705882353,
+    "mean": 0.9882352941176471
+  },
+  "safety": {
+    "recall": 1.0,
+    "false_positive_rate": 0.0,
+    "false_positive_rate_hard": 1.0
+  },
+  "booking_e2e": {
+    "task_success_rate": 1.0,
+    "scenarios": 8
+  },
+  "memory": {
+    "giữ đúng chủ đề": 1.0,
+    "truy xuất đúng (không nhớ)": 0.2,
+    "truy xuất đúng (có nhớ)": 1.0
+  }
+}

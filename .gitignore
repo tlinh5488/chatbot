@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Logs & temp
+logs/
+*.log
+.gradio/
+__huggingface_repos__.json
+
+# Knowledge base big files (embeddings & precomputed indexes)
+data/kb/*.pkl
+data/kb/*.npy
+
+# SQLite dynamic database
+database/*.db
+
+# Virtualenv
+venv/
+env/
+.env

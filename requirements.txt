@@ -1,0 +1,13 @@
+gradio
+ollama
+sentence-transformers
+faiss-cpu
+fastapi
+uvicorn
+requests
+pydantic
+datasets
+torch
+numpy
+pandas
+Pillow
